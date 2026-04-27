@@ -1,0 +1,19 @@
+{
+    "name": "trigo/tricycle-booking-system",
+    "description": "TriGO - Tricycle Booking System with Real-time Location Tracking",
+    "type": "project",
+    "require": {
+        "cboden/ratchet": "^0.4.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "TriGO Development Team",
+            "email": "dev@trigo.local"
+        }
+    ]
+}
